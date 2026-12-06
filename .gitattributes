@@ -1,0 +1,2 @@
+# Preserve exact line endings and bytes for supplied datasets
+data/** -text

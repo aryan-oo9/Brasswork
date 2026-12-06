@@ -1,0 +1,43 @@
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local databases and runtime state (never commit user decisions or caches)
+var/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python bytecode and packaging artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Test and coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# OS, editor, and local agent metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.agents/
+.claude/

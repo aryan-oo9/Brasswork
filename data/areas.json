@@ -1,0 +1,139 @@
+{
+  "as_of": "2026-12-01",
+  "slot_timezone": "Asia/Kolkata",
+  "areas": [
+    {
+      "area_id": "WOOD",
+      "name": "Woodshop",
+      "min_age": 16,
+      "guardian_below": 18,
+      "induction": "IND-WOOD",
+      "open_slots": [
+        [
+          "Tue",
+          "18:00",
+          "21:00"
+        ],
+        [
+          "Sat",
+          "10:00",
+          "16:00"
+        ]
+      ],
+      "capacity": 8,
+      "status": "open"
+    },
+    {
+      "area_id": "ELEC",
+      "name": "Electronics bench",
+      "min_age": 12,
+      "guardian_below": 16,
+      "induction": "IND-ELEC",
+      "open_slots": [
+        [
+          "Mon",
+          "17:00",
+          "20:00"
+        ],
+        [
+          "Wed",
+          "17:00",
+          "20:00"
+        ],
+        [
+          "Sun",
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "capacity": 10,
+      "status": "open"
+    },
+    {
+      "area_id": "PRINT3D",
+      "name": "3D printers",
+      "min_age": 12,
+      "guardian_below": 16,
+      "induction": "IND-PRINT",
+      "open_slots": [
+        [
+          "Thu",
+          "16:00",
+          "20:00"
+        ],
+        [
+          "Sat",
+          "10:00",
+          "14:00"
+        ]
+      ],
+      "capacity": 6,
+      "status": "open"
+    },
+    {
+      "area_id": "LASER",
+      "name": "Laser cutter",
+      "min_age": 16,
+      "guardian_below": 18,
+      "induction": "IND-LASER",
+      "open_slots": [
+        [
+          "Fri",
+          "17:00",
+          "20:00"
+        ],
+        [
+          "Sun",
+          "14:00",
+          "18:00"
+        ]
+      ],
+      "capacity": 4,
+      "status": "closed",
+      "closed_until": "2027-02-15",
+      "note": "Closed for renovation. Not taking new people."
+    },
+    {
+      "area_id": "TEXT",
+      "name": "Textiles studio",
+      "min_age": 12,
+      "guardian_below": 16,
+      "induction": "IND-TEXT",
+      "open_slots": [
+        [
+          "Wed",
+          "18:00",
+          "21:00"
+        ],
+        [
+          "Sun",
+          "10:00",
+          "13:00"
+        ]
+      ],
+      "capacity": 8,
+      "status": "open"
+    },
+    {
+      "area_id": "METAL",
+      "name": "Metal shop",
+      "min_age": 18,
+      "guardian_below": 18,
+      "induction": "IND-METAL",
+      "open_slots": [
+        [
+          "Fri",
+          "18:00",
+          "21:00"
+        ],
+        [
+          "Sat",
+          "14:00",
+          "18:00"
+        ]
+      ],
+      "capacity": 4,
+      "status": "open"
+    }
+  ]
+}

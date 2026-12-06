@@ -1,0 +1,6 @@
+{"application_id": "APP-TEST-1", "applicant": {"name": "Alice"}}
+
+{"application_id": "APP-TEST-2", "applicant": {"name": "Truncated"
+["not", "an", "object"]
+42
+{"application_id": "APP-TEST-3", "applicant": {"name": "Bob"}}
