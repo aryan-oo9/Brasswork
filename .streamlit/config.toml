@@ -1,0 +1,21 @@
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#4C7EA8"
+backgroundColor = "#0E1117"
+secondaryBackgroundColor = "#161B22"
+textColor = "#E6EDF3"
+borderColor = "#2A313D"
+codeBackgroundColor = "#12161D"
+codeTextColor = "#D8DEE9"
+dataframeBorderColor = "#2A313D"
+dataframeHeaderBackgroundColor = "#1C222B"
+dataframeHeaderTextColor = "#D0D7DE"
+greenColor = "#3B8E66"
+orangeColor = "#B88435"
+redColor = "#A84A4A"
+baseRadius = "6px"
+buttonRadius = "6px"
+showWidgetBorder = true
