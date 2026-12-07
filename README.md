@@ -2,6 +2,8 @@
 
 **Brasswork** is an application-triage pipeline and human review workspace built for **Brasswork Makerspace** around a strict operational boundary: **AI drafts notes; people make admission decisions.**
 
+**Demo Walkthrough:** [Watch the 3-minute demo video](https://drive.google.com/file/d/1cWnof9C0M3ZQg7Yx8R2p11ObeB8Uxl5j/view?usp=sharing)
+
 ## Overview
 
 Makerspace staff receive semi-structured workshop applications containing malformed lines, repeat submissions, time-zone availability windows, area prerequisites, and untrusted free text. Brasswork separates deterministic eligibility logic from advisory drafting:
