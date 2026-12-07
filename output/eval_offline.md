@@ -5,7 +5,6 @@
 | Field | Value |
 |---|---|
 | Status | `COMPLETE` |
-| Generated at | `2026-12-06T11:25:22+05:30` |
 | Mode | `offline` |
 | Model | `n/a (offline keyword drafter)` |
 | Prompt version | `n/a` |
